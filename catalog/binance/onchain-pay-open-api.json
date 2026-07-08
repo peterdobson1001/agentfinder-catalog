@@ -1,0 +1,11 @@
+{
+  "identifier": "urn:ai:github.com:binance:binance-skills-hub:onchain-pay-open-api",
+  "displayName": "Onchain Pay Open Api",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/binance/binance-skills-hub/blob/main/skills/binance/onchain-pay/SKILL.md",
+  "description": "|",
+  "metadata": {
+    "sourceSet": "binance-skills-hub",
+    "repoPath": "skills/binance/onchain-pay/SKILL.md"
+  }
+}

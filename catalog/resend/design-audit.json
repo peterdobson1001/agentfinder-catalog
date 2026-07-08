@@ -1,0 +1,11 @@
+{
+  "identifier": "urn:ai:github.com:resend:design-skills:design-audit",
+  "displayName": "Design Audit",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/resend/design-skills/blob/main/design-audit/SKILL.md",
+  "description": "Audit the Resend dashboard for design system alignment.",
+  "metadata": {
+    "sourceSet": "design-skills",
+    "repoPath": "design-audit/SKILL.md"
+  }
+}

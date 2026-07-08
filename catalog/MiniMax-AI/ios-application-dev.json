@@ -1,0 +1,11 @@
+{
+  "identifier": "urn:ai:github.com:MiniMax-AI:skills:ios-application-dev",
+  "displayName": "Ios Application Dev",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/MiniMax-AI/skills/blob/main/skills/ios-application-dev/SKILL.md",
+  "description": "|",
+  "metadata": {
+    "sourceSet": "skills",
+    "repoPath": "skills/ios-application-dev/SKILL.md"
+  }
+}

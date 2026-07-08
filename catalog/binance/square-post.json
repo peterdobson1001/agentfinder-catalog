@@ -1,0 +1,11 @@
+{
+  "identifier": "urn:ai:github.com:binance:binance-skills-hub:square-post",
+  "displayName": "Square Post",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/binance/binance-skills-hub/blob/main/skills/binance/square-post/SKILL.md",
+  "description": "|",
+  "metadata": {
+    "sourceSet": "binance-skills-hub",
+    "repoPath": "skills/binance/square-post/SKILL.md"
+  }
+}

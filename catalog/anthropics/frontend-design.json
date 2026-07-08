@@ -1,0 +1,11 @@
+{
+  "identifier": "urn:ai:github.com:anthropics:skills:frontend-design",
+  "displayName": "Frontend Design",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+  "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one.",
+  "metadata": {
+    "sourceSet": "skills",
+    "repoPath": "skills/frontend-design/SKILL.md"
+  }
+}

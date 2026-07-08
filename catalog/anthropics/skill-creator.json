@@ -1,0 +1,11 @@
+{
+  "identifier": "urn:ai:github.com:anthropics:skills:skill-creator",
+  "displayName": "Skill Creator",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
+  "description": "Create new skills, modify and improve existing skills, and measure skill performance.",
+  "metadata": {
+    "sourceSet": "skills",
+    "repoPath": "skills/skill-creator/SKILL.md"
+  }
+}

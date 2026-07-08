@@ -1,0 +1,11 @@
+{
+  "identifier": "urn:ai:github.com:binance:binance-skills-hub:meme-rush",
+  "displayName": "Meme Rush",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/binance/binance-skills-hub/blob/main/skills/binance-web3/meme-rush/SKILL.md",
+  "description": "|",
+  "metadata": {
+    "sourceSet": "binance-skills-hub",
+    "repoPath": "skills/binance-web3/meme-rush/SKILL.md"
+  }
+}

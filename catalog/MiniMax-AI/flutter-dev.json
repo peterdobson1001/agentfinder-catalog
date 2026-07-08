@@ -1,0 +1,11 @@
+{
+  "identifier": "urn:ai:github.com:MiniMax-AI:skills:flutter-dev",
+  "displayName": "Flutter Dev",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/MiniMax-AI/skills/blob/main/skills/flutter-dev/SKILL.md",
+  "description": "|",
+  "metadata": {
+    "sourceSet": "skills",
+    "repoPath": "skills/flutter-dev/SKILL.md"
+  }
+}

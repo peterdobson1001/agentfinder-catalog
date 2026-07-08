@@ -1,0 +1,11 @@
+{
+  "identifier": "urn:ai:github.com:resend:design-skills:marketing-pages",
+  "displayName": "Marketing Pages",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/resend/design-skills/blob/main/marketing-pages/SKILL.md",
+  "description": "Use when creating, updating, editing, or deleting marketing/public pages in the Resend codebase.",
+  "metadata": {
+    "sourceSet": "design-skills",
+    "repoPath": "marketing-pages/SKILL.md"
+  }
+}

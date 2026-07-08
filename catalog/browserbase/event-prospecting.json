@@ -1,0 +1,11 @@
+{
+  "identifier": "urn:ai:github.com:browserbase:skills:event-prospecting",
+  "displayName": "Event Prospecting",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/browserbase/skills/blob/main/skills/event-prospecting/SKILL.md",
+  "description": "|",
+  "metadata": {
+    "sourceSet": "skills",
+    "repoPath": "skills/event-prospecting/SKILL.md"
+  }
+}

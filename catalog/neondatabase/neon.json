@@ -1,0 +1,11 @@
+{
+  "identifier": "urn:ai:github.com:neondatabase:agent-skills:neon",
+  "displayName": "Neon",
+  "mediaType": "application/ai-skill",
+  "url": "https://github.com/neondatabase/agent-skills/blob/main/skills/neon/SKILL.md",
+  "description": "Overview of the Neon platform for apps and agents, spanning Postgres, Auth, Data API, and the new services: Object Storage, Compute Functions, and AI...",
+  "metadata": {
+    "sourceSet": "agent-skills",
+    "repoPath": "skills/neon/SKILL.md"
+  }
+}
